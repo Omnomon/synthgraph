@@ -20,6 +20,7 @@ data/publications/*
 
 # Large ontology files
 ontology/matsci-v10-semantic-closure.owl
+*.owl
 
 # OS / editor
 .DS_Store
