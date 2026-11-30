@@ -27,3 +27,7 @@ ontology/matsci-v10-semantic-closure.owl
 .vscode/
 .idea/
 /data/matsci-v10-literature-enriched.owl
+/data/extractions/
+/data/graph/
+/data/resolution/
+/data/cache/

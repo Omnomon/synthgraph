@@ -22,3 +22,19 @@ truststore==0.10.5
 typing-inspection==0.4.4
 typing_extensions==4.16.0
 uvicorn==0.54.0
+
+# Paper extraction and notebook review
+anthropic==2.3.0
+docling==2.143.0
+docstring-parser==0.18.0
+jsonschema==4.26.0
+pandas==3.0.5
+pdfplumber==0.11.10
+pint==0.26.2
+rank-bm25==0.2.2
+rdflib==7.6.0
+mp-api>=0.45
+jupyterlab
+ipykernel
+ipywidgets>=8,<9
+PyYAML>=6

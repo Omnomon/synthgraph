@@ -1,7 +1,12 @@
-# feder-kg
+# Synthgraph
 
-Knowledge graph for FEDER data: an OWL ontology loaded into Neo4j, populated with
-entities/relationships extracted by OpenAI, exposed through a FastAPI service and a chatbot.
+Synthgraph extracts source-linked scientific concepts from materials papers for alignment with GEMD and the materials-science ontology.
+
+## Paper extraction
+
+Open [the master notebook](notebooks/master_pipeline.ipynb) from a kernel with the dependencies in `requirements.txt`. Select a PDF from `data/publications/`, inspect the Docling layout and evidence routing, then run the offline GEMD-inspired Profile A projection. The notebook saves the complete pre-LLM package, experiment records and provisional concept alignments under `data/extractions/<paper_id>/`. The bundled v11 OWL and matching v7 indexes supply the class hierarchy. Profile A JSON is an intermediate for GEMD alignment.
+
+The alignment review lists concepts with direct mapping candidates, concepts with reference hints only, and unmapped concepts alongside their source evidence IDs.
 
 ## Layout
 
